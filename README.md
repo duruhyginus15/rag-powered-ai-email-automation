@@ -61,3 +61,6 @@ Developer
 Emmanuel Chibuike Duru
 
 Junior AI Automation Developer
+## Workflow Screenshot
+
+![RAG-Powered AI Email Automation Workflow](rag-powered-ai-email-automation.png)
