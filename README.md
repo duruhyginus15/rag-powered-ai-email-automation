@@ -64,3 +64,25 @@ Junior AI Automation Developer
 ## Workflow Screenshot
 
 ![RAG-Powered AI Email Automation Workflow](rag-powered-ai-email-automation.png)
+## Project Architecture
+
+The system uses two connected automation processes:
+
+### 1. Knowledge-Base Ingestion
+- *Google Drive:* Provides the source documents.
+- *n8n:* Monitors and processes documents.
+- *Embeddings:* Converts document content into vector representations.
+- *Pinecone:* Stores the vectors for future retrieval.
+
+### 2. AI Email Automation
+- *Gmail:* Receives incoming customer emails.
+- *n8n:* Coordinates the email automation process.
+- *JavaScript:* Processes incoming email data.
+- *Text Classifier:* Categorises incoming messages.
+- *AI Agent:* Understands enquiries and generates responses.
+- *Pinecone:* Retrieves relevant information from the knowledge base.
+- *Gmail:* Handles the automated email response.
+
+### How the Components Work Together
+
+The knowledge-base workflow prepares information for retrieval, while the email workflow uses that information to generate relevant, context-aware responses.
