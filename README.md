@@ -61,10 +61,6 @@ Developer
 Emmanuel Chibuike Duru
 
 Junior AI Automation Developer
-## Workflow Screenshot
-
-![RAG-Powered AI Email Automation Workflow](rag-powered-ai-email-automation.png)
-## Project Architecture
 
 The system uses two connected automation processes:
 
@@ -86,3 +82,9 @@ The system uses two connected automation processes:
 ### How the Components Work Together
 
 The knowledge-base workflow prepares information for retrieval, while the email workflow uses that information to generate relevant, context-aware responses.
+## Workflow Screenshot
+
+![RAG-Powered AI Email Automation Workflow](rag-powered-ai-email-automation.png)
+## Project Architecture
+
+
