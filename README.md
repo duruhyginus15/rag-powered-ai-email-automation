@@ -63,7 +63,7 @@ Emmanuel Chibuike Duru
 Junior AI Automation Developer
 
 The system uses two connected automation processes:
-
+## Project Architecture
 ### 1. Knowledge-Base Ingestion
 - *Google Drive:* Provides the source documents.
 - *n8n:* Monitors and processes documents.
@@ -85,6 +85,6 @@ The knowledge-base workflow prepares information for retrieval, while the email 
 ## Workflow Screenshot
 
 ![RAG-Powered AI Email Automation Workflow](rag-powered-ai-email-automation.png)
-## Project Architecture
+
 
 
